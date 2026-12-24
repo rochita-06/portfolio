@@ -347,7 +347,12 @@ export default function IndexView() {
             <div className="contact-content">
               <p className="eyebrow">HAVE A GOOD QUESTION OR A BIG IDEA?</p>
               <h2>Let’s make<br /><em>something</em> matter.</h2>
-              <a className="button button-light" href={`mailto:${contact.email}`}>
+              <a
+                className="button button-light"
+                href={`https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(contact.email)}`}
+                target="_blank"
+                rel="noreferrer"
+              >
                 Start a conversation <Arrow diagonal />
               </a>
               <div className="contact-details">
