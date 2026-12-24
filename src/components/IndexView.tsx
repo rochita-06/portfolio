@@ -125,17 +125,7 @@ function ProjectArtwork({ index }: { index: number }) {
   if (index === 0) {
     return (
       <div className="artwork marine-art" aria-hidden="true">
-        <div className="marine-sun" />
-        <div className="marine-orbit orbit-one" />
-        <div className="marine-orbit orbit-two" />
-        <div className="marine-globe">
-          <span />
-          <span />
-          <span />
-        </div>
-        <div className="map-label label-one">18° 55' N</div>
-        <div className="map-label label-two">BAY OF BENGAL</div>
-        <div className="map-crosshair">+</div>
+        <img src="/marine-intelligence.png" alt="" />
       </div>
     );
   }
@@ -150,16 +140,7 @@ function ProjectArtwork({ index }: { index: number }) {
 
   return (
     <div className="artwork rag-art" aria-hidden="true">
-      <div className="rag-grid" />
-      <div className="rag-doc doc-back"><i /><i /><i /></div>
-      <div className="rag-doc doc-mid"><i /><i /><i /><i /></div>
-      <div className="rag-doc doc-front">
-        <span className="doc-tag">RETRIEVAL</span>
-        <i /><i /><i />
-        <div className="doc-match"><span>match score</span><b>0.94</b></div>
-      </div>
-      <div className="rag-node node-a" />
-      <div className="rag-node node-b" />
+      <img src="/rag-evaluation-harness.png" alt="" />
     </div>
   );
 }
